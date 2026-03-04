@@ -1,0 +1,5 @@
+{
+  "name": "FaceFusion Pro",
+  "description": "Unlimited AI Face Swap without credit. Swap faces in photos accurately and realistically using advanced AI technology.",
+  "requestFramePermissions": ["camera"]
+}

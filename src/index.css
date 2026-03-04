@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-ink: #0A0A0A;
+  --color-paper: #F5F5F4;
+  --color-accent: #10B981; /* Emerald 500 */
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
